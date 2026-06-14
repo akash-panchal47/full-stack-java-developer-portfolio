@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Akash Panchal — Java Backend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- ===== CURSOR ===== -->
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- ===== LOADER ===== -->
+<div class="page-loader" id="pageLoader">
+  <div class="loader-inner">
+    <div class="loader-logo">&lt;AP /&gt;</div>
+    <div class="loader-bar"><div class="loader-fill"></div></div>
+    <p class="loader-text">Initializing Portfolio...</p>
+  </div>
+</div>
+
+<!-- ===== NAV ===== -->
+<nav class="navbar navbar-expand-lg fixed-top glass-nav" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand brand-logo" href="#hero">&lt;<span>AP</span>/&gt;</a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto gap-1">
+        <li class="nav-item"><a class="nav-link nav-pill" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link nav-pill" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link nav-pill" href="#experience">Experience</a></li>
+        <li class="nav-item"><a class="nav-link nav-pill" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link nav-pill" href="#contact">Contact</a></li>
+      </ul>
+      <a href="Akash_Panchal-Java_Developer_Resume.pdf" download class="btn btn-hire ms-3">
+        <i class="fa fa-download me-2"></i>Resume
+      </a>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero-section" id="hero">
+  <canvas id="heroCanvas"></canvas>
+  <div class="hero-grid-overlay"></div>
+  <div class="hero-radial-top"></div>
+  <div class="hero-radial-bottom"></div>
+
+  <div class="container hero-content">
+    <div class="hero-eyebrow">
+      <span class="dot-blink"></span>
+      <span class="mono">Available for opportunities</span>
+    </div>
+    <h1 class="hero-name">
+      <span class="name-line" data-text="Akash">Akash</span>
+      <span class="name-line accent-yellow" data-text="Panchal">Panchal</span>
+    </h1>
+    <div class="hero-role">
+      <span class="mono role-prefix">_role =&gt; </span>
+      <span class="typed-text" id="typedText"></span>
+      <span class="cursor-blink">|</span>
+    </div>
+    <p class="hero-bio">
+      Building robust, scalable backend systems with <span class="highlight-yellow">Spring Boot</span> &amp; <span class="highlight-blue">Java</span>.
+      Passionate about clean architecture and real-world problem solving.
+    </p>
+    <div class="hero-cta d-flex flex-wrap gap-3 mt-4">
+      <a href="#projects" class="btn btn-primary-glow">
+        <span>View Projects</span><i class="fa fa-arrow-right ms-2"></i>
+      </a>
+      <a href="#contact" class="btn btn-outline-glow">
+        <span>Get In Touch</span>
+      </a>
+    </div>
+    <div class="hero-stats d-flex flex-wrap gap-4 mt-5">
+      <div class="stat-card">
+        <span class="stat-num" data-count="2">0</span><span class="stat-plus">+</span>
+        <p class="stat-label">Internships</p>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num" data-count="5">0</span><span class="stat-plus">+</span>
+        <p class="stat-label">Projects Built</p>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num" data-count="6">0</span><span class="stat-plus">+</span>
+        <p class="stat-label">Technologies</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-hint">
+    <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+    <span class="mono">scroll</span>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="section-pad" id="about">
+  <div class="container">
+    <div class="section-label">
+      <span class="mono label-num">01.</span>
+      <span>About Me</span>
+      <div class="label-line"></div>
+    </div>
+    <div class="row align-items-center g-5">
+      <div class="col-lg-5">
+        <div class="avatar-wrap reveal-left">
+          <div class="avatar-hexagon">
+            <div class="avatar-inner">
+              <img src="profile.JPG" alt="Akash Panchal" class="avatar-photo"/>
+            </div>
+          </div>
+          <div class="avatar-glow-ring"></div>
+          <div class="avatar-badge">
+            <i class="fab fa-java"></i>
+            <span>Java Dev</span>
+          </div>
+          <div class="floating-tag tag-spring">Spring Boot</div>
+          <div class="floating-tag tag-mysql">MySQL</div>
+          <div class="floating-tag tag-api">REST API</div>
+        </div>
+      </div>
+      <div class="col-lg-7">
+        <div class="about-content reveal-right">
+          <h2 class="section-title">Full Stack Java <span class="accent-yellow">Backend Developer</span></h2>
+          <p class="about-text">
+            I'm a fresher Java Backend Developer based in <strong>Pune, Maharashtra</strong>, with hands-on
+            experience building RESTful APIs using Spring Boot, Spring Data JPA, and MySQL.
+          </p>
+          <p class="about-text">
+            My journey spans two internships where I contributed to real-world Django full-stack projects,
+            and <span class="highlight-yellow">5+ personal projects</span> where I applied clean layered architecture —
+            Controller → Service → Repository.
+          </p>
+          <p class="about-text">
+            I'm passionate about writing maintainable code, solving complex backend challenges, and continuously
+            evolving as an engineer.
+          </p>
+          <div class="about-info-grid mt-4">
+            <div class="info-row"><span class="info-key mono">location</span><span class="info-val">Pune, Maharashtra, India</span></div>
+            <div class="info-row"><span class="info-key mono">education</span><span class="info-val">B.Tech — IT, KDK College of Engineering</span></div>
+            <div class="info-row"><span class="info-key mono">email</span><span class="info-val">aakashpanchal.20033@gmail.com</span></div>
+            <div class="info-row"><span class="info-key mono">phone</span><span class="info-val">+91 9307492884</span></div>
+            <div class="info-row"><span class="info-key mono">github</span><span class="info-val">github.com/akash-panchal47</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SKILLS ===== -->
+<section class="section-pad bg-subtle" id="skills">
+  <div class="container">
+    <div class="section-label">
+      <span class="mono label-num">02.</span>
+      <span>Skills & Tech Stack</span>
+      <div class="label-line"></div>
+    </div>
+    <div class="row g-4 mt-2">
+
+      <div class="col-lg-4 col-md-6">
+        <div class="skill-card reveal-up" data-delay="0">
+          <div class="skill-card-icon"><i class="fab fa-java"></i></div>
+          <h4 class="skill-card-title">Core Java</h4>
+          <div class="skill-tags">
+            <span class="stag">OOP Principles</span>
+            <span class="stag">Exception Handling</span>
+            <span class="stag">Collections</span>
+            <span class="stag">Core Java</span>
+          </div>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-width="88"><div class="skill-fill"></div></div>
+            <span class="skill-pct">88%</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <div class="skill-card reveal-up" data-delay="100">
+          <div class="skill-card-icon spring-icon"><i class="fas fa-leaf"></i></div>
+          <h4 class="skill-card-title">Spring Ecosystem</h4>
+          <div class="skill-tags">
+            <span class="stag">Spring Boot</span>
+            <span class="stag">Spring Data JPA</span>
+            <span class="stag">REST APIs</span>
+            <span class="stag">MVC Architecture</span>
+          </div>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-width="82"><div class="skill-fill"></div></div>
+            <span class="skill-pct">82%</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <div class="skill-card reveal-up" data-delay="200">
+          <div class="skill-card-icon db-icon"><i class="fas fa-database"></i></div>
+          <h4 class="skill-card-title">Database</h4>
+          <div class="skill-tags">
+            <span class="stag">MySQL</span>
+            <span class="stag">SQLite</span>
+            <span class="stag">CRUD Operations</span>
+            <span class="stag">ORM</span>
+          </div>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-width="80"><div class="skill-fill"></div></div>
+            <span class="skill-pct">80%</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <div class="skill-card reveal-up" data-delay="0">
+          <div class="skill-card-icon py-icon"><i class="fab fa-python"></i></div>
+          <h4 class="skill-card-title">Python / Django</h4>
+          <div class="skill-tags">
+            <span class="stag">Python</span>
+            <span class="stag">Django</span>
+            <span class="stag">Django ORM</span>
+            <span class="stag">Full Stack</span>
+          </div>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-width="75"><div class="skill-fill"></div></div>
+            <span class="skill-pct">75%</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <div class="skill-card reveal-up" data-delay="100">
+          <div class="skill-card-icon fe-icon"><i class="fab fa-html5"></i></div>
+          <h4 class="skill-card-title">Frontend</h4>
+          <div class="skill-tags">
+            <span class="stag">HTML5</span>
+            <span class="stag">CSS3</span>
+            <span class="stag">Bootstrap</span>
+            <span class="stag">JavaScript</span>
+          </div>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-width="70"><div class="skill-fill"></div></div>
+            <span class="skill-pct">70%</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <div class="skill-card reveal-up" data-delay="200">
+          <div class="skill-card-icon tool-icon"><i class="fas fa-tools"></i></div>
+          <h4 class="skill-card-title">Tools & DevOps</h4>
+          <div class="skill-tags">
+            <span class="stag">Git & GitHub</span>
+            <span class="stag">Postman</span>
+            <span class="stag">Maven</span>
+            <span class="stag">VS Code</span>
+          </div>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-width="78"><div class="skill-fill"></div></div>
+            <span class="skill-pct">78%</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== EXPERIENCE ===== -->
+<section class="section-pad" id="experience">
+  <div class="container">
+    <div class="section-label">
+      <span class="mono label-num">03.</span>
+      <span>Experience</span>
+      <div class="label-line"></div>
+    </div>
+    <div class="timeline mt-4">
+
+      <div class="timeline-item reveal-up" data-delay="0">
+        <div class="timeline-dot"></div>
+        <div class="timeline-connector"></div>
+        <div class="timeline-card">
+          <div class="tc-header">
+            <div>
+              <span class="tc-badge">Internship</span>
+              <h4 class="tc-title">Python Django Full Stack Intern</h4>
+              <p class="tc-company"><i class="fas fa-building me-2"></i>VS Software Lab — Baramati</p>
+            </div>
+            <div class="tc-period">
+              <i class="far fa-calendar me-2"></i>Sep 2025 – Dec 2025
+            </div>
+          </div>
+          <ul class="tc-points">
+            <li>Developed backend features and REST APIs focusing on CRUD operations and database integration.</li>
+            <li>Worked with MySQL and SQLite for efficient data management.</li>
+            <li>Collaborated with team members to debug and improve application performance.</li>
+          </ul>
+          <div class="tc-tags">
+            <span>Python</span><span>Django</span><span>MySQL</span><span>REST API</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal-up" data-delay="150">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="tc-header">
+            <div>
+              <span class="tc-badge">Internship</span>
+              <h4 class="tc-title">Python Django Full Stack Intern</h4>
+              <p class="tc-company"><i class="fas fa-building me-2"></i>Virat Consultancies & IT Services — Pune</p>
+            </div>
+            <div class="tc-period">
+              <i class="far fa-calendar me-2"></i>Jun 2024 – Dec 2024
+            </div>
+          </div>
+          <ul class="tc-points">
+            <li>Contributed to development of web applications with focus on backend logic and data handling.</li>
+            <li>Implemented CRUD operations using Django ORM and integrated frontend with backend services.</li>
+            <li>Worked in a team environment under technical guidance to build scalable solutions.</li>
+          </ul>
+          <div class="tc-tags">
+            <span>Python</span><span>Django ORM</span><span>Full Stack</span><span>Team Collaboration</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Certification -->
+    <div class="cert-card reveal-up mt-5">
+      <div class="cert-icon"><i class="fas fa-certificate"></i></div>
+      <div class="cert-content">
+        <h5>1-Month Industrial Training</h5>
+        <p>Python Django Web Development</p>
+      </div>
+      <div class="cert-badge">September 2025</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== PROJECTS ===== -->
+<section class="section-pad bg-subtle" id="projects">
+  <div class="container">
+    <div class="section-label">
+      <span class="mono label-num">04.</span>
+      <span>Projects</span>
+      <div class="label-line"></div>
+    </div>
+    <div class="row g-4 mt-2">
+
+      <!-- Project 1 -->
+      <div class="col-lg-6">
+        <div class="project-card reveal-up" data-delay="0">
+          <div class="project-glow"></div>
+          <div class="pc-top">
+            <div class="pc-number mono">01</div>
+            <div class="pc-links">
+              <a href="https://github.com/akash-panchal47" target="_blank" rel="noopener" class="pc-link" title="View on GitHub">
+                <i class="fab fa-github"></i>
+              </a>
+            </div>
+          </div>
+          <div class="pc-icon">
+            <i class="fas fa-graduation-cap"></i>
+          </div>
+          <h3 class="pc-title">Student Management System</h3>
+          <p class="pc-desc">
+            Full-stack system using Spring Boot and MySQL to efficiently manage student records,
+            academic data, and administrative workflows. Features complete CRUD operations via RESTful APIs
+            with layered architecture (Controller → Service → Repository).
+          </p>
+          <div class="pc-highlights">
+            <div class="pc-highlight"><i class="fas fa-check-circle me-2"></i>Layered Architecture Pattern</div>
+            <div class="pc-highlight"><i class="fas fa-check-circle me-2"></i>RESTful API Design</div>
+            <div class="pc-highlight"><i class="fas fa-check-circle me-2"></i>Responsive Bootstrap UI</div>
+          </div>
+          <div class="pc-tech">
+            <span>Java</span>
+            <span>Spring Boot</span>
+            <span>MySQL</span>
+            <span>Spring Data JPA</span>
+            <span>Bootstrap</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="col-lg-6">
+        <div class="project-card project-card-blue reveal-up" data-delay="150">
+          <div class="project-glow glow-blue"></div>
+          <div class="pc-top">
+            <div class="pc-number mono">02</div>
+            <div class="pc-links">
+              <a href="https://github.com/akash-panchal47" target="_blank" rel="noopener" class="pc-link" title="View on GitHub">
+                <i class="fab fa-github"></i>
+              </a>
+            </div>
+          </div>
+          <div class="pc-icon pc-icon-blue">
+            <i class="fas fa-gavel"></i>
+          </div>
+          <h3 class="pc-title">Online Auction Management System</h3>
+          <p class="pc-desc">
+            Secure platform with role-based authentication for Admin, Seller, and Buyer.
+            Features real-time bidding, session management, and multi-layer security.
+            Built with Django ORM for efficient database management.
+          </p>
+          <div class="pc-highlights">
+            <div class="pc-highlight"><i class="fas fa-check-circle me-2"></i>Role-Based Auth (Admin/Seller/Buyer)</div>
+            <div class="pc-highlight"><i class="fas fa-check-circle me-2"></i>Real-Time Bidding System</div>
+            <div class="pc-highlight"><i class="fas fa-check-circle me-2"></i>Multi-Layer Security</div>
+          </div>
+          <div class="pc-tech pc-tech-blue">
+            <span>Python</span>
+            <span>Django</span>
+            <span>MySQL</span>
+            <span>Bootstrap</span>
+            <span>JavaScript</span>
+          </div>
+        </div>
+      </div>
+
+      
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== EDUCATION ===== -->
+<section class="section-pad" id="education">
+  <div class="container">
+    <div class="section-label">
+      <span class="mono label-num">05.</span>
+      <span>Education</span>
+      <div class="label-line"></div>
+    </div>
+    <div class="row g-4 mt-2">
+      <div class="col-md-6">
+        <div class="edu-card reveal-up" data-delay="0">
+          <div class="edu-icon"><i class="fas fa-university"></i></div>
+          <div class="edu-content">
+            <span class="edu-type">B.Tech</span>
+            <h4>Information Technology</h4>
+            <p class="edu-inst">KDK College of Engineering, Nagpur</p>
+            <div class="edu-meta">
+              <span><i class="far fa-calendar me-1"></i>2022 – 2025</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="edu-card reveal-up" data-delay="100">
+          <div class="edu-icon edu-icon-blue"><i class="fas fa-school"></i></div>
+          <div class="edu-content">
+            <span class="edu-type">Diploma</span>
+            <h4>Computer Engineering</h4>
+            <p class="edu-inst">Shri Shivaji Polytechnic Institute, Parbhani</p>
+            <div class="edu-meta">
+              <span><i class="far fa-calendar me-1"></i>2022</span>
+              <span class="edu-gpa">Score: <strong>80.40%</strong></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="section-pad bg-subtle" id="contact">
+  <div class="container">
+    <div class="section-label">
+      <span class="mono label-num">06.</span>
+      <span>Get In Touch</span>
+      <div class="label-line"></div>
+    </div>
+    <div class="row g-5 mt-2 align-items-center">
+      <div class="col-lg-5">
+        <div class="contact-left reveal-left">
+          <h2 class="contact-heading">Let's <span class="accent-yellow">Work</span><br/>Together</h2>
+          <p class="contact-sub">
+            I'm actively looking for Java Backend Developer opportunities.
+            Have an exciting project or a role in mind? Let's talk.
+          </p>
+          <div class="contact-links">
+            <a href="mailto:aakashpanchal.20033@gmail.com" class="contact-link">
+              <div class="cl-icon"><i class="far fa-envelope"></i></div>
+              <div>
+                <span class="cl-label">Email</span>
+                <span class="cl-val">aakashpanchal.20033@gmail.com</span>
+              </div>
+            </a>
+            <a href="tel:+919307492884" class="contact-link">
+              <div class="cl-icon"><i class="fas fa-phone"></i></div>
+              <div>
+                <span class="cl-label">Phone</span>
+                <span class="cl-val">+91 9307492884</span>
+              </div>
+            </a>
+            <a href="https://www.linkedin.com/in/akash-panchal2003/" target="_blank" rel="noopener" class="contact-link">
+              <div class="cl-icon"><i class="fab fa-linkedin-in"></i></div>
+              <div>
+                <span class="cl-label">LinkedIn</span>
+                <span class="cl-val">akash-panchal2003</span>
+              </div>
+            </a>
+            <a href="https://github.com/akash-panchal47" target="_blank" rel="noopener" class="contact-link">
+              <div class="cl-icon"><i class="fab fa-github"></i></div>
+              <div>
+                <span class="cl-label">GitHub</span>
+                <span class="cl-val">akash-panchal47</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-7">
+        <div class="contact-form-wrap reveal-right">
+          <form id="contactForm" novalidate>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <div class="form-group-custom">
+                  <input type="text" id="fname" class="form-input" placeholder=" " required/>
+                  <label class="form-label-float">Your Name</label>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="form-group-custom">
+                  <input type="email" id="femail" class="form-input" placeholder=" " required/>
+                  <label class="form-label-float">Email Address</label>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="form-group-custom">
+                  <input type="text" id="fsubject" class="form-input" placeholder=" "/>
+                  <label class="form-label-float">Subject</label>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="form-group-custom">
+                  <textarea id="fmessage" class="form-input form-textarea" placeholder=" " rows="5" required></textarea>
+                  <label class="form-label-float">Your Message</label>
+                </div>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-primary-glow w-100" id="sendBtn">
+                  <span id="btnText"><i class="fas fa-paper-plane me-2"></i>Send Message</span>
+                  <span id="btnLoader" style="display:none"><i class="fas fa-spinner fa-spin me-2"></i>Sending...</span>
+                </button>
+              </div>
+            </div>
+            <div id="formMsg" class="form-message mt-3" style="display:none"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-logo">&lt;<span>AP</span>/&gt;</div>
+      <p class="footer-copy">Crafted with <span class="accent-yellow">❤</span> by Akash Panchal © 2026</p>
+      <div class="footer-socials">
+        <a href="https://www.linkedin.com/in/akash-panchal2003/" target="_blank" rel="noopener" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://github.com/akash-panchal47" target="_blank" rel="noopener" title="GitHub"><i class="fab fa-github"></i></a>
+        <a href="mailto:aakashpanchal.20033@gmail.com" title="Email"><i class="far fa-envelope"></i></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to Top -->
+<button class="back-top" id="backTop" title="Back to top">
+  <i class="fas fa-chevron-up"></i>
+</button>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
